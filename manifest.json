@@ -1,0 +1,7 @@
+{
+    "zip_url":  "http://127.0.0.1:8000/jarvis-10.0.1.zip",
+    "channel":  "stable",
+    "sha256":  "eaa2d78182541e06b539b7d77335a457b9e636d5854ccfb8444d13e934dce042",
+    "version":  "10.0.1",
+    "notes":  "Тестовый релиз автообновления."
+}
